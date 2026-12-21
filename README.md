@@ -8,11 +8,10 @@
 
 I support open, reproducible AI research. I oppose Anthropic’s restrictions on public use of AI tools for model research. Developers should be able to decide who can use their work. That’s why I’ve adopted [MITNC-1.0](https://github.com/the-shop/mitnc) for selected personal projects. See each repository’s license for its terms.
 
-**采用 MITNC-1.0 的项目 · Projects using MITNC-1.0**
+**采用 MITNC-1.0 的部分项目 · Selected projects using MITNC-1.0**
 
-- [ai-trading-harness-simulation](https://github.com/MorphieEndless/ai-trading-harness-simulation)
+- [snowluma-remote-mcp](https://github.com/MorphieEndless/snowluma-remote-mcp)
 - [codex-radar-mcp](https://github.com/MorphieEndless/codex-radar-mcp)
 - [maibot-shuyushi-slayer](https://github.com/MorphieEndless/maibot-shuyushi-slayer)
 - [minimax-tts-skill](https://github.com/MorphieEndless/minimax-tts-skill)
 - [opencode-session-generator](https://github.com/MorphieEndless/opencode-session-generator)
-- [snowluma-remote-mcp](https://github.com/MorphieEndless/snowluma-remote-mcp)
